@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GasFinder – Cheapest Gas Station Finder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI','Malgun Gothic',sans-serif;background:#0d111a;color:#e8ecf4}
+.wrap{max-width:980px;margin:0 auto;padding:56px 24px}
+.logo{display:inline-flex;align-items:center;gap:14px}.logo b{width:52px;height:52px;border-radius:14px;background:#10b981;display:grid;place-items:center;font-size:28px}
+h1{font-size:44px;margin:28px 0 8px}p.lead{font-size:19px;color:#8b95a9;max-width:640px;line-height:1.6}
+.btn{display:inline-block;margin:26px 12px 0 0;padding:15px 26px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.primary{background:#10b981;color:#fff}.ghost{border:1px solid #262f45;color:#e8ecf4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:56px}
+.card{background:#1a2030;border:1px solid #262f45;border-radius:16px;padding:22px}.card h3{margin:8px 0 6px}.card p{margin:0;color:#8b95a9;line-height:1.5}
+.i{font-size:26px}footer{margin-top:56px;color:#64748b;font-size:14px}
+code{background:#1a2030;padding:2px 6px;border-radius:6px}
+</style></head><body><div class="wrap">
+<div class="logo"><b>⛽</b><span style="font-size:22px;font-weight:700">GasFinder</span></div>
+<h1>Find the cheapest gas station in Korea</h1>
+<p class="lead">A Windows desktop app that uses the Korea National Oil Corporation's <b>Opinet</b> open API
+to compare fuel prices in every city and district, with a live map, analysis and favorites.</p>
+<a id="dl" class="btn primary" href="#">⬇ Download GasFinder.exe</a>
+<a id="src" class="btn ghost" href="#">View source code</a>
+<div class="grid">
+<div class="card"><div class="i">🔍</div><h3>Smart area search</h3><p>Type one letter and see every province, city and district that starts with it.</p></div>
+<div class="card"><div class="i">🗺️</div><h3>Live map</h3><p>Price markers for every station, cheapest in green, with fast cached map tiles.</p></div>
+<div class="card"><div class="i">📊</div><h3>Analysis</h3><p>Cheapest, average, national comparison, savings on a 50 L fill-up and brand chart.</p></div>
+<div class="card"><div class="i">⛽</div><h3>5 fuel types</h3><p>Gasoline, premium, diesel, LPG and kerosene, sortable by price, name and brand.</p></div>
+<div class="card"><div class="i">💾</div><h3>Saved locally</h3><p>SQLite database keeps your results and favorites after restarting the app.</p></div>
+<div class="card"><div class="i">🌗</div><h3>Modern design</h3><p>Dark and light themes, station cards, details with facilities and all fuel prices.</p></div>
+</div>
+<footer>Run <code>GasFinder.exe</code> on Windows · enter your free Opinet API key on first launch ·
+Built with Python, CustomTkinter, SQLite · Data: Opinet (KNOC)</footer>
+</div>
+<script>
+// builds the links from the GitHub Pages address: https://USER.github.io/REPO/
+var user=location.hostname.split('.')[0], repo=location.pathname.split('/')[1]||'';
+var base='https://github.com/'+user+'/'+repo;
+document.getElementById('dl').href=base+'/releases/latest/download/GasFinder.exe';
+document.getElementById('src').href=base;
+</script></body></html>
