@@ -1,0 +1,7 @@
+__pycache__/
+build/
+dist/
+*.spec
+settings.json
+gas_stations.db
+map_cache/

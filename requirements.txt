@@ -1,0 +1,5 @@
+requests>=2.31
+pyproj>=3.6
+tkintermapview>=1.29
+customtkinter>=5.2
+pyinstaller>=6.0
